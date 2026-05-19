@@ -1,0 +1,13 @@
+.vscode
+build
+tmp
+*.log
+*.objdump
+*.smt2
+core.*
+release
+exported
+.claude
+.copilot
+.github
+.spec
